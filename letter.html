@@ -1,0 +1,778 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>A Letter For You 💙</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+background:linear-gradient(135deg,#0d1b2a,#1b263b);
+display:flex;
+justify-content:center;
+align-items:center;
+min-height:100vh;
+font-family:Georgia,serif;
+color:white;
+}
+
+/* COMMON */
+
+.screen{
+width:100%;
+min-height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+padding:25px;
+}
+
+
+/* LETTER */
+
+.letter-box{
+width:85%;
+max-width:750px;
+
+background:
+linear-gradient(
+rgba(255,255,255,0.65),
+rgba(255,255,255,0.65)
+),
+url("images/abi.jpg");
+
+background-size:cover;
+background-position:center;
+
+padding:35px;
+border-radius:18px;
+
+box-shadow:
+0 10px 30px rgba(0,0,0,.4);
+
+color:#222;
+}
+
+h2{
+text-align:center;
+margin-bottom:20px;
+color:#8b4513;
+}
+
+#typing{
+font-size:18px;
+line-height:1.8;
+white-space:pre-wrap;
+min-height:320px;
+}
+
+
+/* BUTTON */
+
+button{
+display:block;
+margin:20px auto 0;
+
+padding:12px 30px;
+
+background:#ff7b54;
+color:white;
+
+border:none;
+border-radius:8px;
+
+font-size:16px;
+cursor:pointer;
+
+transition:.3s;
+}
+
+button:hover{
+transform:scale(1.04);
+}
+
+
+/* FINISH */
+
+#finishBtn{
+display:none;
+background:#2563eb;
+border-radius:30px;
+}
+
+.show{
+display:block !important;
+animation:fadeIn 1s ease;
+}
+
+
+/* CHECK PAGE */
+
+#checkPage{
+display:none;
+text-align:center;
+}
+
+.check-title{
+font-size:30px;
+margin-bottom:20px;
+color:#dbeafe;
+}
+
+.check-text{
+font-size:20px;
+line-height:1.8;
+color:#cbd5e1;
+}
+
+.check-btn{
+background:#2563eb;
+border-radius:30px;
+}
+
+
+/* =========================
+   BIRTHDAY PAGE
+========================= */
+
+#birthdayPage{
+display:none;
+text-align:center;
+
+background:
+radial-gradient(
+circle at center,
+#102f5c 0%,
+#07101a 55%,
+#03070d 100%
+);
+}
+
+
+/* Birthday container */
+
+.birthday-wrap{
+text-align:center;
+}
+
+
+/* Tamil birthday text */
+
+.happy{
+font-size:34px;
+font-weight:bold;
+
+color:#63b9ff;
+
+letter-spacing:2px;
+
+text-shadow:
+0 0 8px #168cff,
+0 0 18px rgba(70,170,255,.8),
+0 0 35px rgba(50,140,255,.6);
+
+opacity:0;
+
+animation:
+blueReveal 2s ease forwards;
+}
+
+
+/* My Dear */
+
+.birthday{
+margin-top:18px;
+
+font-family:
+"Brush Script MT",
+"Segoe Script",
+cursive;
+
+font-size:75px;
+
+font-weight:bold;
+font-style:italic;
+
+color:#e6b84c;
+
+text-shadow:
+0 0 8px rgba(255,210,100,.6),
+0 0 25px rgba(255,180,50,.35);
+
+opacity:0;
+
+animation:
+dearReveal 2s ease 1.5s forwards;
+}
+
+
+/* Small message */
+
+.small-message{
+margin-top:30px;
+
+font-size:17px;
+line-height:1.7;
+
+color:#dbeafe;
+
+opacity:0;
+
+animation:
+messageShow 2s ease 3s forwards;
+}
+
+
+/* BGM */
+
+#birthdayBgm{
+display:none;
+}
+
+
+/* =========================
+   GIFT
+========================= */
+
+#giftBox{
+display:none;
+text-align:center;
+margin-top:45px;
+
+animation:giftReveal 1s ease;
+}
+
+.gift{
+font-size:70px;
+cursor:pointer;
+
+display:inline-block;
+
+animation:giftBounce 1.5s infinite;
+}
+
+.gift-title{
+font-size:18px;
+color:#d8bd79;
+margin-bottom:15px;
+}
+
+#giftMessage{
+display:none;
+text-align:center;
+
+animation:messageReveal 1.5s ease;
+}
+
+.gift-message{
+font-size:42px;
+font-weight:bold;
+
+color:#63b9ff;
+
+text-shadow:
+0 0 10px #168cff,
+0 0 25px rgba(50,150,255,.8);
+
+}
+
+
+/* =========================
+   ANIMATIONS
+========================= */
+
+@keyframes blueReveal{
+
+0%{
+opacity:0;
+transform:scale(.5);
+filter:blur(12px);
+}
+
+50%{
+opacity:.7;
+}
+
+100%{
+opacity:1;
+transform:scale(1);
+filter:blur(0);
+
+text-shadow:
+0 0 8px #168cff,
+0 0 20px #168cff,
+0 0 40px rgba(50,150,255,.8);
+}
+
+}
+
+
+@keyframes dearReveal{
+
+0%{
+opacity:0;
+transform:translateY(25px) scale(.8);
+}
+
+100%{
+opacity:1;
+transform:translateY(0) scale(1);
+}
+
+}
+
+
+@keyframes messageShow{
+
+from{
+opacity:0;
+transform:translateY(15px);
+}
+
+to{
+opacity:1;
+transform:translateY(0);
+}
+
+}
+
+
+@keyframes fadeIn{
+
+from{
+opacity:0;
+transform:translateY(20px);
+}
+
+to{
+opacity:1;
+transform:translateY(0);
+}
+
+}
+
+
+@keyframes giftReveal{
+
+from{
+opacity:0;
+transform:translateY(30px) scale(.7);
+}
+
+to{
+opacity:1;
+transform:translateY(0) scale(1);
+}
+
+}
+
+
+@keyframes giftBounce{
+
+0%,100%{
+transform:translateY(0);
+}
+
+50%{
+transform:translateY(-12px);
+}
+
+}
+
+
+@keyframes messageReveal{
+
+from{
+opacity:0;
+transform:scale(.5);
+}
+
+to{
+opacity:1;
+transform:scale(1);
+}
+
+}
+
+
+/* MOBILE */
+
+@media(max-width:500px){
+
+.letter-box{
+width:95%;
+padding:25px 18px;
+}
+
+#typing{
+font-size:16px;
+}
+
+.happy{
+font-size:25px;
+letter-spacing:1px;
+}
+
+.birthday{
+font-size:52px;
+}
+
+.small-message{
+font-size:15px;
+}
+
+.check-title{
+font-size:26px;
+}
+
+.check-text{
+font-size:17px;
+}
+
+.gift{
+font-size:60px;
+}
+
+.gift-title{
+font-size:16px;
+}
+
+.gift-message{
+font-size:32px;
+}
+
+}
+
+</style>
+
+</head>
+
+
+<body>
+
+
+<!-- =========================
+     LETTER SCREEN
+========================= -->
+
+<div class="screen" id="letterPage">
+
+<div class="letter-box">
+
+<h2>
+💙 A Letter For You
+</h2>
+
+<p id="typing"></p>
+
+<button id="finishBtn" onclick="finishLetter()">
+✨ Finish
+</button>
+
+<button onclick="startLetter()">
+Open Letter
+</button>
+
+</div>
+
+</div>
+
+
+
+<!-- =========================
+     CHECK PAGE
+========================= -->
+
+<div class="screen" id="checkPage">
+
+<div>
+
+<div class="check-title">
+Miss You loosu💙 
+</div>
+
+<div class="check-text">
+
+Letter padichacha? 👀
+
+<br><br>
+
+loosu 
+
+</div>
+
+<button class="check-btn" onclick="showBirthday()">
+Yes, I Read It 💙
+</button>
+
+</div>
+
+</div>
+
+
+
+<!-- =========================
+     BIRTHDAY PAGE
+========================= -->
+
+<div class="screen" id="birthdayPage">
+
+
+<!-- BGM -->
+
+<audio
+id="birthdayBgm"
+src="voice/bgm.mp4"
+loop>
+</audio>
+
+
+<div class="birthday-wrap" id="birthdayContent">
+
+
+<!-- TAMIL WISH -->
+
+<div class="happy">
+இனிய பிறந்தநாள் வாழ்த்துக்கள்
+</div>
+
+
+<!-- MY DEAR -->
+
+<div class="birthday">
+My Dear 🫂😘
+</div>
+
+
+<!-- SMALL MESSAGE -->
+
+<div class="small-message">
+
+May your day be filled with
+happiness, love & blessings. 💙
+
+</div>
+
+
+<!-- GIFT -->
+
+<div id="giftBox">
+
+<div class="gift-title">
+Do you want Gift 🎁
+</div>
+
+<div class="gift" onclick="openGift()">
+🎁
+</div>
+
+</div>
+
+
+<!-- GIFT MESSAGE -->
+
+<div id="giftMessage">
+
+<div class="gift-message">
+✨Abi irukkala aprm enna gift Venum brother kku 🤭😁
+<br>
+The Dare  vanthacha dey  🫣.... Vanthuttuna abi ku msg podunga ....
+Abi reach aayitunu 🤭😍🫠
+</div>
+
+</div>
+
+
+</div>
+
+</div>
+
+
+
+<script>
+
+
+/* =========================
+   LETTER
+========================= */
+
+const letter=`Dear Friend,
+
+Enna dey sirichuttu irukkingalooo.........   Avasra pattu finish button click pannirathinga😁 fulla ah read pannunga loosu ......
+
+Love you loosu💗 ......mental ....kirukku ....rmba rmba miss u🫂 loosu.
+.....naama pesa start panni  3 months than fulla complete aayiduku loosu..
+..aana ethoo rmba years pazhaguna maari irukku☺️ .......namma ivloo
+ close aavomnu ninakkevey illa dey........ Rmba pidichurukku loosu ungala.......
+ kandippa intha bonding ah life long  iptiye maintain aaganum dey........
+ .Abi sonna maari unga goal ah achieve panna kandippa unga kooda irupen loosu.......
+ antha momentlayum unga kooda irukkanum......ithu abi yoda aasai loosu......... Evlovooo kastama situation,happy aana situation lam thaandi vanthuruppinga loosu..... Athey maari than inimey irukka koodiya days um neraya pakkanum .....eppavum strong ah antha situation ah face pannanum loosu .......
+ethuva irunthalum paathukkalam........loosu......eppo nalum ungalukku abi tta pesanumnu feel aana pesuna nalla irukkumnu feel aana  abi kku
+
+With lots of love,
+
+💙 Your Friend`;
+
+
+let started=false;
+
+
+function startLetter(){
+
+if(started) return;
+
+started=true;
+
+let i=0;
+
+document.getElementById("typing").innerHTML="";
+
+
+function type(){
+
+if(i < letter.length){
+
+document.getElementById("typing").innerHTML
++= letter.charAt(i);
+
+i++;
+
+setTimeout(type,40);
+
+}
+
+}
+
+type();
+
+
+/* FINISH AFTER 5 SECONDS */
+
+setTimeout(function(){
+
+document
+.getElementById("finishBtn")
+.classList
+.add("show");
+
+},5000);
+
+}
+
+
+
+/* =========================
+   FINISH LETTER
+========================= */
+
+function finishLetter(){
+
+document
+.getElementById("letterPage")
+.style.display="none";
+
+document
+.getElementById("checkPage")
+.style.display="flex";
+
+}
+
+
+
+/* =========================
+   BIRTHDAY PAGE
+========================= */
+
+function showBirthday(){
+
+document
+.getElementById("checkPage")
+.style.display="none";
+
+document
+.getElementById("birthdayPage")
+.style.display="flex";
+
+
+/* PLAY BGM */
+
+const bgm =
+document.getElementById("birthdayBgm");
+
+bgm.volume=0.35;
+
+bgm.currentTime=0;
+
+bgm.play().catch(function(error){
+
+console.log(error);
+
+});
+
+
+/* GIFT AFTER 7 SECONDS */
+
+setTimeout(function(){
+
+document
+.getElementById("giftBox")
+.style.display="block";
+
+},7000);
+
+}
+
+
+
+/* =========================
+   OPEN GIFT
+========================= */
+
+function openGift(){
+
+/* Hide birthday content */
+
+document
+.getElementById("birthdayContent")
+.querySelector(".happy")
+.style.display="none";
+
+document
+.getElementById("birthdayContent")
+.querySelector(".birthday")
+.style.display="none";
+
+document
+.getElementById("birthdayContent")
+.querySelector(".small-message")
+.style.display="none";
+
+document
+.getElementById("giftBox")
+.style.display="none";
+
+
+/* Show message */
+
+document
+.getElementById("giftMessage")
+.style.display="block";
+
+}
+
+</script>
+
+
+</body>
+
+</html>

@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>The Beginning</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+background:linear-gradient(135deg,#0f172a,#1e293b,#111827);
+overflow:hidden;
+color:white;
+}
+
+.container{
+text-align:center;
+max-width:750px;
+padding:30px;
+animation:fadeIn 2s;
+}
+
+h1{
+font-size:48px;
+margin-bottom:20px;
+color:#00c3ff;
+letter-spacing:2px;
+}
+
+img{
+width:250px;
+height:250px;
+border-radius:20px;
+object-fit:cover;
+box-shadow:0 10px 30px rgba(255,255,255,.2);
+margin-bottom:30px;
+animation:float 3s ease-in-out infinite;
+}
+
+.letter{
+background:rgba(255,255,255,.08);
+background-image: url(images\IMG_5283.jpg);
+padding:30px;
+border-radius:20px;
+backdrop-filter:blur(10px);
+line-height:2;
+font-size:18px;
+color:#f5f5f5;
+margin-bottom:35px;
+}
+
+button{
+padding:15px 40px;
+font-size:18px;
+border:none;
+border-radius:50px;
+background:#00eeff;
+color:#111;
+cursor:pointer;
+transition:.3s;
+font-weight:bold;
+}
+
+button:hover{
+transform:scale(1.08);
+box-shadow:0 0 20px gold;
+}
+
+@keyframes fadeIn{
+
+from{
+opacity:0;
+transform:translateY(40px);
+}
+
+to{
+opacity:1;
+transform:translateY(0);
+}
+
+}
+
+@keyframes float{
+
+0%{
+transform:translateY(0px);
+}
+
+50%{
+transform:translateY(-10px);
+}
+
+100%{
+transform:translateY(0px);
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1> The Beginning</h1>
+
+
+<div class="letter">
+
+<p><b>Dear You,</b> 💙</p>
+
+<p>Brother</p>
+
+<p>R.Arockia Rejees<b>😍 </b></p>
+
+<p>Beyond this page are memories, smiles, laughter,</p>
+
+<p>and little surprises waiting just for you.</p>
+
+<p>smiles, memories and things I wanted you to keep.</p>
+
+<p><b>Your journey begins now... ✨</b></p>
+
+</div>
+<a href="journey.html" onclick="unlockRe()">
+    <button>Begin the Journey →</button>
+</a>
+
+<script>
+function unlockRe(){
+    localStorage.setItem("journey","2");
+}
+</script>
+
+
+</div>
+
+</body>
+</html>

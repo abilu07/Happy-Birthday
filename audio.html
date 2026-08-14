@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>A Song You Didn't Ask For 😂</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,Helvetica,sans-serif;
+}
+
+body{
+min-height:100vh;
+background:
+radial-gradient(circle at top,#182b45,#080b12 65%);
+color:white;
+display:flex;
+justify-content:center;
+align-items:center;
+padding:25px 15px;
+}
+
+.container{
+width:100%;
+max-width:620px;
+text-align:center;
+}
+
+/* COMMON CARD */
+
+.card{
+background:rgba(255,255,255,.06);
+border:1px solid rgba(255,255,255,.13);
+border-radius:28px;
+padding:35px 22px;
+box-shadow:0 20px 45px rgba(0,0,0,.4);
+animation:fadeUp .8s ease;
+}
+
+.hidden{
+display:none;
+}
+
+/* TITLE */
+
+h1{
+font-size:35px;
+color:#6ecbff;
+margin-bottom:18px;
+text-shadow:0 0 15px rgba(110,203,255,.45);
+}
+
+p{
+font-size:18px;
+line-height:1.8;
+color:#c5d0df;
+margin-bottom:25px;
+}
+
+/* EMOJI */
+
+.big-icon{
+font-size:55px;
+margin-bottom:15px;
+}
+
+/* AUDIO */
+
+.audio-box{
+margin:25px auto;
+padding:18px;
+background:rgba(0,0,0,.25);
+border-radius:20px;
+border:1px solid rgba(110,203,255,.15);
+}
+
+audio{
+width:100%;
+}
+
+/* MESSAGE */
+
+.message{
+margin-top:20px;
+font-size:16px;
+line-height:1.7;
+color:#aebed1;
+font-style:italic;
+}
+
+/* BUTTON */
+
+button{
+padding:13px 32px;
+border:none;
+border-radius:50px;
+background:linear-gradient(135deg,#3787ff,#64c8ff);
+color:white;
+font-size:17px;
+font-weight:bold;
+cursor:pointer;
+transition:.3s;
+box-shadow:0 8px 25px rgba(50,150,255,.2);
+}
+
+button:hover{
+transform:scale(1.05);
+}
+
+/* FUN CARD */
+
+.fun-card{
+border-color:rgba(255,190,70,.25);
+}
+
+.fun-title{
+color:#ffd166;
+text-shadow:0 0 15px rgba(255,209,102,.3);
+}
+
+/* MOBILE */
+
+@media(max-width:500px){
+
+.card{
+padding:30px 18px;
+}
+
+h1{
+font-size:29px;
+}
+
+p{
+font-size:16px;
+}
+
+button{
+font-size:16px;
+padding:12px 28px;
+}
+
+}
+
+/* ANIMATION */
+
+@keyframes fadeUp{
+
+from{
+opacity:0;
+transform:translateY(25px);
+}
+
+to{
+opacity:1;
+transform:translateY(0);
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+
+<!-- STEP 1 -->
+
+<div class="card" id="step1">
+
+<div class="big-icon">
+🎤
+</div>
+
+<h1>Hello... 😂</h1>
+
+<p>
+
+Dare-ah ippo complete pannalamnu
+ninaikuren...
+
+<br><br>
+
+Okay thana? 😌
+
+<br><br>
+
+Kelunga kelunga deiii... 💙
+
+</p>
+
+<button onclick="showStep2()">
+Continue ➜
+</button>
+
+</div>
+
+
+<!-- STEP 2 -->
+
+<div class="card hidden" id="step2">
+
+<div class="big-icon">
+⚠️
+</div>
+
+<h1>One Small Warning</h1>
+
+<p>
+
+The singer is definitely
+<strong>NOT</strong> a professional. 😂
+
+<br><br>
+
+But the effort...
+
+<br>
+
+<strong>100% real. 💙</strong>
+
+</p>
+
+<button onclick="showStep3()">
+I'm Ready 🎤
+</button>
+
+</div>
+
+
+<!-- STEP 3 -->
+
+<div class="card hidden" id="step3">
+
+<div class="big-icon">
+🎶
+</div>
+
+<h1>A Song for You </h1>
+
+<p>
+
+I don't know if it's perfect...
+
+<br>
+
+But I wanted this little moment
+to be part of your birthday. 💙
+
+</p>
+
+<div class="audio-box">
+
+<audio controls>
+
+<source src="voice/voice.mpeg" type="audio/mpeg">
+
+Your browser does not support audio.
+
+</audio>
+
+</div>
+
+<div class="message">
+abiiiiiii
+
+</div>
+
+<br>
+
+<button onclick="showStep4()">
+Okay... There's More 😂
+</button>
+
+</div>
+
+
+<!-- STEP 4 -->
+
+<div class="card hidden fun-card" id="step4">
+
+<div class="big-icon">
+🤣🎶
+</div>
+
+<h1 class="fun-title">
+And Now... The Fun One!
+</h1>
+ 
+
+<br><br>
+konjam comedy ah than irukkum dey
+adjust pannikonga 😂   
+
+</p>
+
+<div class="audio-box">
+
+
+<audio id="funAudio" controls>
+    <source src="voice\audio2.mpeg" type="audio/mpeg">
+    Your browser does not support audio.
+    const funAudio = document.getElementById("funAudio");
+funAudio.volume = 0.4;
+</audio>
+
+</div>
+
+<div class="message">
+
+sirikkathinga deyyyy
+
+<br>
+
+Brother 💙
+
+</div>
+
+<br>
+
+<button onclick="unlockNext()">
+Next Note →
+</button>
+
+</div>
+
+
+</div>
+
+
+<script>
+
+/* STEP 1 */
+
+function showStep2(){
+
+document.getElementById("step1").style.display="none";
+
+document.getElementById("step2").classList.remove("hidden");
+
+}
+
+
+/* STEP 2 */
+
+function showStep3(){
+
+document.getElementById("step2").style.display="none";
+
+document.getElementById("step3").classList.remove("hidden");
+
+}
+
+
+/* STEP 3 */
+
+function showStep4(){
+
+document.getElementById("step3").style.display="none";
+
+document.getElementById("step4").classList.remove("hidden");
+
+}
+
+
+/* NEXT CHAPTER */
+
+function unlockNext(){
+
+localStorage.setItem("journey","5");
+
+window.location.href="journey.html";
+
+}
+
+</script>
+
+</body>
+
+</html>

@@ -1,0 +1,322 @@
+<!DOCTYPE html>  <html lang="ta">  
+<head>  <meta charset="UTF-8">  
+<meta name="viewport" content="width=device-width, initial-scale=1.0">  <title>A Calling Written Before You ✝️</title>  <style>  
+  
+*{  
+margin:0;  
+padding:0;  
+box-sizing:border-box;  
+font-family:Arial,Helvetica,sans-serif;  
+}  
+  
+body{  
+min-height:100vh;  
+background:#07101a;  
+color:white;  
+display:flex;  
+justify-content:center;  
+align-items:center;  
+padding:25px 18px;  
+overflow:hidden;  
+}  
+  
+.container{  
+width:100%;  
+max-width:650px;  
+text-align:center;  
+}  
+  
+/* FIRST SCREEN */  
+  
+#intro{  
+animation:fadeIn 1.5s ease;  
+}  
+  
+.cross{  
+font-size:45px;  
+margin-bottom:25px;  
+}  
+  
+.small-title{  
+font-size:13px;  
+letter-spacing:4px;  
+color:#c9a85c;  
+margin-bottom:20px;  
+}  
+  
+h1{  
+font-size:38px;  
+font-weight:500;  
+line-height:1.3;  
+margin-bottom:20px;  
+}  
+  
+.intro-text{  
+font-size:17px;  
+line-height:1.9;  
+color:#aeb9c5;  
+margin-bottom:35px;  
+}  
+  
+.open-btn{  
+padding:14px 30px;  
+border:1px solid #c9a85c;  
+border-radius:50px;  
+background:transparent;  
+color:#d8bd79;  
+font-size:16px;  
+cursor:pointer;  
+transition:.4s;  
+}  
+  
+.open-btn:hover{  
+background:#c9a85c;  
+color:#07101a;  
+}  
+  
+  
+/* MAIN */  
+  
+#calling{  
+display:none;  
+animation:fadeIn 1s ease;  
+}  
+  
+.chapter{  
+font-size:12px;  
+letter-spacing:4px;  
+color:#c9a85c;  
+margin-bottom:20px;  
+}  
+  
+.verse-box{  
+padding:30px 20px;  
+border-top:1px solid rgba(201,168,92,.35);  
+border-bottom:1px solid rgba(201,168,92,.35);  
+}  
+  
+.verse{  
+font-size:21px;  
+line-height:2;  
+color:#f3f1e9;  
+font-style:italic;  
+}  
+  
+.reference{  
+margin-top:20px;  
+font-size:15px;  
+color:#c9a85c;  
+}  
+  
+.message{  
+margin-top:35px;  
+font-size:19px;  
+line-height:1.9;  
+color:#d8dee5;  
+}  
+  
+.highlight{  
+color:#e0c77f;  
+}  
+  
+  
+/* FINAL */  
+  
+#final{  
+display:none;  
+animation:fadeIn 1s ease;  
+}  
+  
+.final-cross{  
+font-size:38px;  
+margin-bottom:25px;  
+}  
+  
+.final-title{  
+font-size:30px;  
+margin-bottom:25px;  
+}  
+  
+.final-text{  
+font-size:18px;  
+line-height:2;  
+color:#b8c3cf;  
+}  
+  
+.prayer{  
+margin-top:30px;  
+font-size:17px;  
+line-height:1.9;  
+color:#e0c77f;  
+font-style:italic;  
+}  
+  
+.next-btn{  
+margin-top:35px;  
+padding:13px 32px;  
+border:none;  
+border-radius:50px;  
+background:#d8bd79;  
+color:#07101a;  
+font-size:16px;  
+cursor:pointer;  
+transition:.3s;  
+}  
+  
+.next-btn:hover{  
+transform:scale(1.05);  
+}  
+  
+  
+/* ANIMATION */  
+  
+@keyframes fadeIn{  
+  
+from{  
+opacity:0;  
+transform:translateY(25px);  
+}  
+  
+to{  
+opacity:1;  
+transform:translateY(0);  
+}  
+  
+}  
+  
+  
+/* PHONE */  
+  
+@media(max-width:500px){  
+  
+h1{  
+font-size:30px;  
+}  
+  
+.intro-text{  
+font-size:15px;  
+}  
+  
+.verse{  
+font-size:18px;  
+line-height:1.9;  
+}  
+  
+.message{  
+font-size:17px;  
+}  
+  
+.final-title{  
+font-size:26px;  
+}  
+  
+.final-text{  
+font-size:16px;  
+}  
+  
+}  
+  
+</style>  </head>  <body>  <div class="container">  
+    <!-- FIRST SCREEN -->  <div id="intro"> 
+         <div class="small-title">
+Brother💙
+</div>
+
+<h1>
+SERVUS DOMINI
+</h1>
+
+<p class="intro-text">
+
+Seven years ago, you chose a path<br>
+that was more than just a decision.
+
+<br><br>
+
+Six years have passed <br>
+filled with faith, learning, service,
+and countless moments that shaped you.
+
+<br><br>
+
+And now, the seventh year is unfolding... ✝️
+
+<br><br>
+
+May the same God who called you
+continue to guide every step ahead. 💙
+
+</p>
+
+</p>  <button class="open-btn" onclick="openCalling()">  
+Open the Word →  
+</button>  </div>  <!-- VERSE SCREEN -->  <div id="calling">  <div class="chapter">  
+JEREMIAH 1 : 5  
+</div>  <div class="verse-box">  <div class="verse">  “தாய் வயிற்றில் உன்னை நான் உருவாக்கு
+முன்பே அறிந்திருந்தேன்;
+
+<br>  நீ பிறக்குமுன்பே உன்னைத்
+திருநிலைப்படுத்தினேன்;
+
+<br>  மக்களினங்களுக்கு இறைவாக்கினனாக
+உன்னை ஏற்படுத்தினேன்.”
+
+</div>  <div class="reference">  
+எரேமியா 1:5  
+</div>  </div>  <div class="message">  Abi yoda brother ah 24 years ku munnadiye en aalu select pannitaru dey
+
+<br>  <span class="highlight">  
+You will always be special in God’s loving 💜☺️  
+</span>  </div>  <button class="next-btn" onclick="showFinal()">  
+Continue →  
+</button>  </div>  <!-- FINAL SCREEN -->  <div id="final">  <div class="final-cross">  
+✝️  
+</div>  <div class="small-title">  
+FOR THE JOURNEY AHEAD  
+</div>  <div class="final-title">  
+Brother💙
+</div>  <div class="final-text">  Abi ungalukkaga daily special ah prayer pannikuren loosu
+
+<br>  marakkama ordination kku kooptanum soliten 
+
+</div>  <div class="prayer">  May God guide your steps,<br>
+strengthen your heart,<br>
+and make your life<br>
+a beautiful answer to His calling.
+
+<br><br>
+
+God bless your journey. 💙
+
+</div>  <button class="next-btn" onclick="unlockNext()">  
+Continue →  
+</button>  </div>  </div>  <script>  
+  
+function openCalling(){  
+  
+document.getElementById("intro").style.display="none";  
+  
+document.getElementById("calling").style.display="block";  
+  
+}  
+  
+  
+function showFinal(){  
+  
+document.getElementById("calling").style.display="none";  
+  
+document.getElementById("final").style.display="block";  
+  
+}  
+  
+  
+function unlockNext(){  
+  
+localStorage.setItem("journey","7");  
+  
+window.location.href="journey.html";  
+  
+}  
+  
+</script>  </body>  
+</html>

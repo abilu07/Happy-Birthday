@@ -1,0 +1,180 @@
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    min-height:100vh;
+    background:linear-gradient(180deg,#050505,#111,#1a1a1a);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    overflow:hidden;
+    color:white;
+}
+
+.overlay{
+    position:fixed;
+    inset:0;
+    background:
+    radial-gradient(circle at top,#ffd54f22,transparent 40%),
+    radial-gradient(circle at bottom,#2196f322,transparent 45%);
+}
+
+.container{
+    width:95%;
+    max-width:1100px;
+    text-align:center;
+    position:relative;
+    z-index:10;
+}
+
+.title{
+    font-size:42px;
+    color:#FFD700;
+    margin-bottom:10px;
+}
+
+.subtitle{
+    color:#ddd;
+    margin-bottom:45px;
+    font-size:18px;
+}
+
+.piano{
+    width:100%;
+    max-width:900px;
+    margin:auto;
+    position:relative;
+}
+
+.white-keys{
+    display:flex;
+    justify-content:center;
+}
+
+.key{
+    width:95px;
+    height:330px;
+    background:white;
+    margin:2px;
+    border-radius:0 0 10px 10px;
+    display:flex;
+    justify-content:center;
+    align-items:flex-end;
+    padding-bottom:20px;
+    text-decoration:none;
+    color:black;
+    font-size:24px;
+    font-weight:bold;
+    transition:.25s;
+    box-shadow:
+    inset 0 -8px 15px rgba(0,0,0,.2),
+    0 8px 15px rgba(0,0,0,.5);
+}
+
+.key:hover{
+    transform:translateY(6px);
+}
+
+.active{
+    animation:glow 1.5s infinite;
+}
+
+.locked{
+    opacity:.45;
+    pointer-events:none;
+}
+
+.finale{
+    background:#ffe082;
+}
+
+.black-keys{
+    position:absolute;
+    width:100%;
+    display:flex;
+    justify-content:center;
+    top:0;
+    pointer-events:none;
+}
+
+.black{
+    width:60px;
+    height:190px;
+    background:#111;
+    margin:0 18px;
+    border-radius:0 0 8px 8px;
+    box-shadow:0 5px 15px rgba(0,0,0,.8);
+}
+
+.space{
+    width:90px;
+}
+
+.info{
+    margin-top:45px;
+    padding:25px;
+    border-radius:20px;
+    background:rgba(255,255,255,.08);
+    backdrop-filter:blur(12px);
+}
+
+.info h2{
+    color:#FFD700;
+    margin-bottom:12px;
+}
+
+.info p{
+    color:#ddd;
+    line-height:1.8;
+}
+
+@keyframes glow{
+
+0%{
+box-shadow:0 0 10px gold;
+}
+
+50%{
+box-shadow:0 0 35px gold;
+}
+
+100%{
+box-shadow:0 0 10px gold;
+}
+
+}
+
+@media(max-width:768px){
+
+.title{
+font-size:28px;
+}
+
+.subtitle{
+font-size:15px;
+}
+
+.key{
+width:45px;
+height:220px;
+font-size:15px;
+}
+
+.black{
+width:28px;
+height:120px;
+margin:0 8px;
+}
+
+.space{
+width:45px;
+}
+
+}
